@@ -1,0 +1,59 @@
+{
+  "default_webhook": "https://hooks.example.com/default",
+  "routes": [
+    {
+      "category": "security",
+      "severity": ["CRITICAL", "ERROR"],
+      "team": "security-ops",
+      "webhook_url": "https://hooks.example.com/security-ops"
+    },
+    {
+      "category": "security",
+      "severity": ["WARNING", "INFO"],
+      "team": "security-review",
+      "webhook_url": "https://hooks.example.com/security-review"
+    },
+    {
+      "category": "bug",
+      "severity": ["CRITICAL"],
+      "team": "oncall-engineering",
+      "webhook_url": "https://hooks.example.com/oncall"
+    },
+    {
+      "category": "bug",
+      "severity": ["ERROR", "WARNING", "INFO"],
+      "team": "engineering-triage",
+      "webhook_url": "https://hooks.example.com/eng-triage"
+    },
+    {
+      "category": "infrastructure",
+      "severity": ["CRITICAL", "ERROR"],
+      "team": "devops",
+      "webhook_url": "https://hooks.example.com/devops"
+    },
+    {
+      "category": "infrastructure",
+      "severity": ["WARNING", "INFO"],
+      "team": "platform-team",
+      "webhook_url": "https://hooks.example.com/platform"
+    },
+    {
+      "category": "feature_request",
+      "severity": ["FEATURE_REQUEST", "INFO", "WARNING", "ERROR", "CRITICAL"],
+      "team": "product",
+      "webhook_url": "https://hooks.example.com/product"
+    },
+    {
+      "category": "support",
+      "severity": ["CRITICAL", "ERROR"],
+      "team": "support-escalation",
+      "webhook_url": "https://hooks.example.com/support-esc"
+    },
+    {
+      "category": "support",
+      "severity": ["WARNING", "INFO", "FEATURE_REQUEST"],
+      "team": "support-general",
+      "webhook_url": "https://hooks.example.com/support"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+services:
+  ticket-processor:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./routing_config.json:/app/routing_config.json
